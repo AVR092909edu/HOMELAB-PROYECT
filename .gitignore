@@ -1,0 +1,22 @@
+# Secretos: nunca se suben
+.env
+*.env
+!*.env.example
+*.key
+*.pem
+*_rsa
+*_ed25519
+secrets/
+
+# Datos de servicios (se respaldan aparte, no van a Git)
+data/
+**/data/
+work/
+conf/
+*.sqlite
+*.db
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

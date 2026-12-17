@@ -1,0 +1,339 @@
+{
+ "exportado": "2026-12-17 14:49",
+ "fuente": "guia-html",
+ "version": "v0.5",
+ "fase_actual": "F0",
+ "progreso": {
+  "completadas": 5,
+  "total": 61
+ },
+ "actividades": {
+  "plan-homelab": {
+   "titulo": "Entender qué es un homelab, sus usos y sus límites",
+   "fase": "F0",
+   "estado": "ok"
+  },
+  "plan-nitro": {
+   "titulo": "Evaluar la Nitro 5 como primera pieza",
+   "fase": "F0",
+   "estado": "ok"
+  },
+  "plan-plataforma": {
+   "titulo": "Elegir la plataforma: Proxmox + máquinas virtuales + Docker",
+   "fase": "F0",
+   "estado": "ok"
+  },
+  "plan-remoto": {
+   "titulo": "Definir el acceso remoto: Tailscale, sin abrir puertos",
+   "fase": "F0",
+   "estado": "ok"
+  },
+  "plan-plano": {
+   "titulo": "Crear el plano interactivo del homelab",
+   "fase": "F0",
+   "estado": "ok"
+  },
+  "inv-datos": {
+   "titulo": "Datos base: 8 GB de RAM (por confirmar), NVMe 512 GB, HDD 1 TB, Windows instalado",
+   "fase": "F0",
+   "estado": "en"
+  },
+  "m1-limpieza": {
+   "titulo": "Misión 1 · Limpieza ligera de polvo",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m2-discos": {
+   "titulo": "Misión 2 · Salud de los discos con CrystalDiskInfo",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m2-ram": {
+   "titulo": "Misión 2 · RAM exacta y ranuras ocupadas",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m2-modelo": {
+   "titulo": "Misión 2 · Modelo exacto de la etiqueta (AN515-xx)",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m2-vtx": {
+   "titulo": "Misión 2 · Virtualización VT-x habilitada",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m3-temps": {
+   "titulo": "Misión 3 · Temperaturas de referencia con HWiNFO",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "inv-pasta": {
+   "titulo": "Servicio técnico: cambio de pasta térmica",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m4-respaldo": {
+   "titulo": "Misión 4 · Respaldar los archivos de la Nitro",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-ipconfig": {
+   "titulo": "ipconfig /all: puerta de enlace, máscara y servidor DHCP",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-panel": {
+   "titulo": "Entrar al panel del módem con la clave de la etiqueta",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-dispositivos": {
+   "titulo": "Ver los dispositivos conectados: panel, arp -a o Fing",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-dhcp": {
+   "titulo": "Identificar el rango DHCP del módem",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-mac": {
+   "titulo": "MAC Ethernet de la Nitro con getmac /v",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-ipfija": {
+   "titulo": "Decidir la IP fija: reserva en el módem o fuera del rango DHCP (plan B)",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-cgnat": {
+   "titulo": "Prueba de CGNAT: IP WAN contra cualesmiip.com",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m9-clave": {
+   "titulo": "Misión 9 · Cambiar la clave de administración del módem",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m9-wifi": {
+   "titulo": "Misión 9 · WiFi en WPA2/WPA3, WPS y UPnP apagados",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "red-claude": {
+   "titulo": "Opcional: hacer el reconocimiento junto a Claude desde la app de escritorio",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m5-usb": {
+   "titulo": "Misión 5 · USB con Ventoy + ISO de Proxmox verificada con SHA256",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m6-wsl": {
+   "titulo": "Misión 6 · WSL con Ubuntu para practicar la terminal",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m7-git": {
+   "titulo": "Misión 7 · GitHub, Git y la entrada 000-inventario",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m7-carpeta": {
+   "titulo": "Conectar la guía a la carpeta del repositorio",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m7-commit": {
+   "titulo": "Activar la revisión y el commit asistido cada 2 días",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m8-google": {
+   "titulo": "Misión 8 · Revisión de seguridad de Google",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m8-2fa": {
+   "titulo": "Misión 8 · Verificación en dos pasos con app autenticadora",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m8-hibp": {
+   "titulo": "Misión 8 · Revisar tu correo en haveibeenpwned.com",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "m8-bitwarden": {
+   "titulo": "Misión 8 · Empezar a usar Bitwarden",
+   "fase": "F0",
+   "estado": "pen"
+  },
+  "f1-instalar": {
+   "titulo": "Instalar Proxmox VE en el NVMe con IP fija",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-repos": {
+   "titulo": "Repositorios sin suscripción y primera actualización",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-usuario": {
+   "titulo": "Usuario personal con 2FA; root solo para emergencias",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-red-alm": {
+   "titulo": "Puente vmbr0 y almacenamientos local, local-lvm y hdd-datos",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-tailscale": {
+   "titulo": "Tailscale con aprobación de dispositivos",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-prueba": {
+   "titulo": "Prueba real: panel de Proxmox desde datos móviles",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-vm101": {
+   "titulo": "VM 101 con Ubuntu Desktop + primer snapshot",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f1-miniproyecto": {
+   "titulo": "Primer mini proyecto de Linux",
+   "fase": "F1",
+   "estado": "pen"
+  },
+  "f2-vm100": {
+   "titulo": "VM 100 con Debian 13 y Docker",
+   "fase": "F2",
+   "estado": "pen"
+  },
+  "f2-endurecer": {
+   "titulo": "Firewall ufw, actualizaciones automáticas y SSH con llaves",
+   "fase": "F2",
+   "estado": "pen"
+  },
+  "f2-adguard": {
+   "titulo": "AdGuard Home y DNS repartido por DHCP",
+   "fase": "F2",
+   "estado": "pen"
+  },
+  "f2-kuma": {
+   "titulo": "Uptime Kuma con alertas",
+   "fase": "F2",
+   "estado": "pen"
+  },
+  "f2-compose": {
+   "titulo": "Archivos docker-compose versionados en Git",
+   "fase": "F2",
+   "estado": "pen"
+  },
+  "f3-caddy": {
+   "titulo": "Caddy con HTTPS",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f3-vault": {
+   "titulo": "Vaultwarden y migración desde Bitwarden",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f3-vzdump": {
+   "titulo": "Respaldo nocturno vzdump al HDD",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f3-restic": {
+   "titulo": "Copia cifrada fuera de casa con restic",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f3-restaurar": {
+   "titulo": "Primera prueba de restauración",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f3-ups": {
+   "titulo": "Comprar un UPS",
+   "fase": "F3",
+   "estado": "pen"
+  },
+  "f4-ram": {
+   "titulo": "Mejora a 16 GB de RAM (2×8)",
+   "fase": "F4",
+   "estado": "pen"
+  },
+  "f4-medir": {
+   "titulo": "Medir cuánto ocupa Google Fotos de la familia",
+   "fase": "F4",
+   "estado": "pen"
+  },
+  "f4-immich": {
+   "titulo": "Immich en paralelo con Google Fotos",
+   "fase": "F4",
+   "estado": "pen"
+  },
+  "f4-usuarios": {
+   "titulo": "Un usuario de Immich por persona",
+   "fase": "F4",
+   "estado": "pen"
+  },
+  "f5-jellyfin": {
+   "titulo": "Jellyfin con Quick Sync",
+   "fase": "F5",
+   "estado": "fut"
+  },
+  "f5-kali": {
+   "titulo": "VM 102 Kali en la red aislada vmbr1",
+   "fase": "F5",
+   "estado": "fut"
+  },
+  "f5-openwrt": {
+   "titulo": "Router propio con OpenWrt detrás del de Movistar (plan C)",
+   "fase": "F5",
+   "estado": "fut"
+  },
+  "f5-headscale": {
+   "titulo": "Headscale: coordinación VPN autoalojada",
+   "fase": "F5",
+   "estado": "fut"
+  },
+  "f5-nas": {
+   "titulo": "Evaluar un NAS si falta espacio",
+   "fase": "F5",
+   "estado": "fut"
+  }
+ },
+ "bitacora": [
+  {
+   "n": 0,
+   "ver": "v0.5",
+   "ts": "2026-12-17 12:00",
+   "id": null,
+   "title": "Planeación completada",
+   "ph": "F0",
+   "kind": "ok",
+   "notes": "Definimos el proyecto: qué es el homelab y sus límites, evaluación de la Nitro 5, plataforma Proxmox + máquinas virtuales + Docker, acceso remoto con Tailscale sin abrir puertos y el plano interactivo."
+  },
+  {
+   "n": 1,
+   "ver": "v0.5",
+   "ts": "2026-12-17 13:59",
+   "id": null,
+   "title": "Nota libre",
+   "ph": "",
+   "kind": "nota",
+   "notes": "17-12-2026 mientras que consigo acceso a la nitro 5 y al modem de mi casa, crée el repositorio en github y la carpeta local donde se verificarán los estados de archivos cada dos días para hacer push eventualmente."
+  }
+ ]
+}

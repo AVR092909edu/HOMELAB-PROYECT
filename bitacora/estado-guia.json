@@ -1,5 +1,5 @@
 {
- "exportado": "2026-12-17 14:49",
+ "exportado": "2026-12-18 11:23",
  "fuente": "guia-html",
  "version": "v0.5",
  "fase_actual": "F0",
@@ -139,7 +139,7 @@
    "estado": "pen"
   },
   "m7-git": {
-   "titulo": "Misión 7 · GitHub, Git y la entrada 000-inventario",
+   "titulo": "Misión 7 · GitHub, repositorio privado y carpeta del proyecto",
    "fase": "F0",
    "estado": "pen"
   },
